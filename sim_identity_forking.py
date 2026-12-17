@@ -230,5 +230,7 @@ if __name__ == "__main__":
     axes[0, 0].set_ylabel("Identity Cost ($c$)")
     axes[1, 0].set_ylabel("Identity Cost ($c$)")
     fig.colorbar(im, ax=axes.ravel().tolist(), label="Mean Cooperation Rate", shrink=0.85)
+    fig.text(0.5, 1.02, "SUPERSEDED — analytical overlay does not match simulation",
+             ha="center", va="bottom", color="darkred", fontsize=15, weight="bold")
     plt.savefig("phase_transition_4panel.png", dpi=300, bbox_inches="tight")
     print("Saved phase_transition_4panel.png")
