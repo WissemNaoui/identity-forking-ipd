@@ -1,5 +1,7 @@
 # Identity Forking in Iterated Social Dilemmas
 
+> **Research integrity notice:** The manuscript’s analytical timing and escrow claims do not match the implementation in important cases. See [research/RESEARCH_AUDIT.md](research/RESEARCH_AUDIT.md) for reproducible counterexamples, limitations, and a proposed research plan. The original scripts and outputs are retained as historical artifacts.
+
 Simulation code and CSV data for **"Identity Forking in Iterated Social Dilemmas: Phase Transitions and Refundable Escrow Countermeasures"** by Wissem Naoui (ORCID: [0009-0005-1370-6103](https://orcid.org/0009-0005-1370-6103)).
 
 ## Overview
