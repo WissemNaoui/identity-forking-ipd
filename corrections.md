@@ -1,0 +1,5 @@
+# Corrections to research-process statements
+
+- **Access is not specification.** The full text of Nowak and Sigmund (1993) was not accessible during our check. That is an access limitation; it does not establish that the paper omitted its methods or parameters. An inability to find a source or result likewise does not establish its nonexistence. See [the loop](research/nowak_sigmund_1993/LOOP.md).
+- **Axelrod entries.** The partial implementation covers three of the fourteen submitted strategies plus RANDOM, which was not a submission. The previous claim that exactly nine of the fourteen descriptions could not be reconstructed was unsupported; number implemented is not a count of descriptions that are underspecified. See [the loop](research/axelrod1980/LOOP.md).
+- **Bibliography and oracle.** The first tournament's ranking appears in Table 2 of Axelrod (1980), not Table 1 of Axelrod and Hamilton (1981). The win-stay, lose-shift paper discussed in this repository is Nowak and Sigmund (1993), not 1992.
